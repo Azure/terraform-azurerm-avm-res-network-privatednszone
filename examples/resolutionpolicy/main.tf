@@ -2,7 +2,7 @@ data "azurerm_client_config" "current" {}
 
 module "naming" {
   source  = "Azure/avm-utl-naming/azure"
-  version = "0.2.0"
+  version = "0.3.0"
 }
 
 # create the resource group
@@ -54,7 +54,7 @@ module "private_dns_zone" {
 
 module "avm_storageaccount" {
   source  = "Azure/avm-res-storage-storageaccount/azurerm"
-  version = "0.11.0"
+  version = "0.11.2"
 
   location         = azurerm_resource_group.avmrg.location
   name             = module.naming.names.storage_account.name_unique
